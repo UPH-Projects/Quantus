@@ -1,8 +1,9 @@
 import { useState } from "react";
 import { Link, useLocation } from "react-router-dom";
-import { Menu, X, Rocket } from "lucide-react";
+import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
+import logo from "@/assets/logo.png";
 
 const navLinks = [
   { name: "Home", path: "/" },
@@ -25,7 +26,11 @@ export const Navigation = () => {
         <div className="flex items-center justify-between h-16">
           {/* Logo */}
           <Link to="/" className="flex items-center gap-2 group">
-            <Rocket className="w-8 h-8 text-primary group-hover:animate-float" />
+            <img
+              src={logo}
+              alt="Quantus logo"
+              className="h-8 w-8 rounded-md object-cover ring-1 ring-primary/20"
+            />
             <span className="text-2xl font-bold gradient-text">Quantus</span>
           </Link>
 
